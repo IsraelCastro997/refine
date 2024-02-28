@@ -17,8 +17,8 @@
   "module": "dist/esm/index.js",
   "typings": "dist/index.d.ts",
   "scripts": {
-    "build": "tsup --format esm,cjs,iife --minify --legacy-output",
-    "dev": "tsup --watch --format esm,cjs,iife --legacy-output",
+    "build": "node init && tsup --format esm,cjs,iife --minify --legacy-output",
+    "dev": "node init && tsup --watch --format esm,cjs,iife --legacy-output",
     "generate-theme": "npx @emeks/antd-custom-theme-generator -w --antd ../../node_modules/antd ./src/assets/styles/custom-theme.less ./src/assets/styles/styles.min.css",
     "prepare": "npm run build",
     "test": "jest --passWithNoTests --runInBand"

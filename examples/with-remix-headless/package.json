@@ -3,12 +3,12 @@
   "private": true,
   "sideEffects": false,
   "scripts": {
-    "build": "refine build",
+    "build": "node init && refine build",
     "cypress": "cypress open -C ./cypress.config.ts",
     "cypress:run": "cypress run -C ./cypress.config.ts",
-    "dev": "refine dev",
+    "dev": "node init && refine dev",
     "refine": "refine",
-    "start:prod": "refine start"
+    "start:prod": "node init && refine start"
   },
   "dependencies": {
     "@refinedev/cli": "^2.16.26",

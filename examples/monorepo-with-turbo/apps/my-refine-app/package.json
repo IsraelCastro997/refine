@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "tsc && refine build",
-    "dev": "refine dev",
+    "build": "node init && tsc && refine build",
+    "dev": "node init && refine dev",
     "preview": "refine start",
     "refine": "refine"
   },

@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "cross-env DISABLE_ESLINT_PLUGIN=true react-scripts build",
-    "dev": "react-scripts start",
+    "build": "node init && cross-env DISABLE_ESLINT_PLUGIN=true react-scripts build",
+    "dev": "node init && react-scripts start",
     "eject": "react-scripts eject",
-    "start": "react-scripts start",
+    "start": "node init && react-scripts start",
     "test": "react-scripts test"
   },
   "browserslist": {

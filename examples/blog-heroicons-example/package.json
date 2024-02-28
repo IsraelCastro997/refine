@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "react-scripts build",
+    "build": "node init && react-scripts build",
     "compile": "npx tailwindcss -i ./src/styles/styles.css -o ./public/styles/styles.css --watch",
     "eject": "react-scripts eject",
-    "start": "react-scripts start",
+    "start": "node init && react-scripts start",
     "test": "react-scripts test"
   },
   "browserslist": {

@@ -4,8 +4,8 @@
   "private": true,
   "license": "MIT",
   "scripts": {
-    "build": "nx build",
-    "start": "nx start",
+    "build": "node init && nx build",
+    "start": "node init && nx start",
     "test": "nx test"
   },
   "browserslist": {

@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "refine build && rm -rf .next/cache",
-    "dev": "refine dev",
-    "start:prod": "refine start",
+    "build": "node init && refine build && rm -rf .next/cache",
+    "dev": "node init && refine dev",
+    "start:prod": "node init && refine start",
     "svgr": "npx @svgr/cli src/icons -d src/components/icons --typescript --no-svgo"
   },
   "dependencies": {
