@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node init && refine build",
+    "build": "refine build",
     "lint": "eslint '**/*.{js,jsx,ts,tsx}'",
-    "start": "node init && cross-env NODE_OPTIONS=--max_old_space_size=4096 refine dev",
-    "start:prod": "node init && refine start"
+    "start": "cross-env NODE_OPTIONS=--max_old_space_size=4096 refine dev",
+    "start:prod": "refine start"
   },
   "dependencies": {
     "@ant-design/icons": "5.0.1",

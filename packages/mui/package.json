@@ -10,8 +10,8 @@
   "module": "dist/esm/index.js",
   "typings": "dist/index.d.ts",
   "scripts": {
-    "build": "node init && tsup --format esm,cjs,iife --minify --legacy-output",
-    "dev": "node init && tsup --watch --format esm,cjs,iife --legacy-output",
+    "build": "tsup --format esm,cjs,iife --minify --legacy-output",
+    "dev": "tsup --watch --format esm,cjs,iife --legacy-output",
     "prepare": "npm run build",
     "test": "jest --passWithNoTests --runInBand"
   },

@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node init && refine build",
-    "dev": "node init && refine dev",
+    "build": "refine build",
+    "dev": "refine dev",
     "preview": "refine start",
     "refine": "refine",
     "test": "jest --passWithNoTests --runInBand"

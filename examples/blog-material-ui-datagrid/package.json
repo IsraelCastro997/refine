@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node init && tsc && refine build",
-    "dev": "node init && refine dev",
+    "build": "tsc && refine build",
+    "dev": "refine dev",
     "preview": "refine start",
     "refine": "refine"
   },

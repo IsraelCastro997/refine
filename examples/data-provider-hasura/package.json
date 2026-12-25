@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node init && tsc && refine build",
+    "build": "tsc && refine build",
     "codegen": "graphql-codegen",
-    "dev": "node init && refine dev",
+    "dev": "refine dev",
     "preview": "refine start",
     "refine": "refine"
   },
